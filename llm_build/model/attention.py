@@ -4,7 +4,7 @@ import torch.nn as nn
 from config import MyConfig
 
 
-class CausalSelfAttention(nn.Module):
+class MultiHeadAttention(nn.Module):
 
     def __init__(self, config: MyConfig):
         super().__init__()
